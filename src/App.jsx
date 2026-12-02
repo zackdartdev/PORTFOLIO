@@ -1110,8 +1110,8 @@ export default function App() {
                   </div>
                   <div>
                     <span className="text-[9px] uppercase text-neutral-500 block">Intelligence Studio / IT Operations</span>
-                    <a href="mailto:contato.zackstudio@gmail.com" className="text-xs text-emerald-400 hover:underline font-mono">
-                      contato.zackstudio@gmail.com
+                    <a href="mailto:contato.zacklab@gmail.com" className="text-xs text-emerald-400 hover:underline font-mono">
+                      contato.zacklab@gmail.com
                     </a>
                   </div>
                   <div>
