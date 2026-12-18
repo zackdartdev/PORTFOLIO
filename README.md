@@ -1,22 +1,20 @@
-# Zack Neural Engine · portfólio em React
+# Zack Neural Engine · React portfolio
 
-O portfólio combina seleção de idioma, exemplos de ERP e um formulário em etapas. [main.jsx](src/main.jsx) monta a aplicação e [App.jsx](src/App.jsx) concentra as interações.
+The portfolio includes a language switcher, ERP examples and a multistep form. [main.jsx](src/main.jsx) mounts the app. [App.jsx](src/App.jsx) handles interactions. Use Node.js and npm. Open the URL printed by the development server.
 
-## No terminal
+## Terminal
 
-Na raiz do repositório, execute os comandos abaixo.
+Run these commands from the repository root.
 
 ```sh
 npm install
-# Compilar antes de iniciar o servidor de desenvolvimento
+# Build before starting the development server
 npm run build
 npm run dev
 ```
 
-## Notas de desenvolvimento
+## Development notes
 
-Abra o endereço que o Vite imprimir no terminal. Use Node.js e npm.
+Select an ERP, switch languages and return to the form. If a selection disappears, inspect `activeERP`, `lang` and `formStep` in React DevTools. Validating one step should preserve data from previous steps.
 
-Escolha um ERP, mude o idioma e volte ao formulário. Se uma escolha desaparecer, acompanhe `activeERP`, `lang` e `formStep` no React DevTools. A validação de uma etapa não deve descartar dados das anteriores.
-
-Para inspecionar a versão compilada, execute `npm run preview`. Confira as fontes também com a rede desativada, pois o CSS importa recursos externos.
+Run `npm run preview` to inspect the production build. Check typography offline as well, since the CSS imports external fonts.
